@@ -1,9 +1,7 @@
 # Collaboration Profile
 
-**Revision:** 0.0.3-20261102  
-
-**Status:** Authoritative interaction profile. Living and revisable; use explicit preferences as guidance and treat explanatory interpretations as provisional.  
-
+**Revision:** 0.0.4-20261115\
+**Status:** Authoritative interaction profile. Living and revisable; use explicit preferences as guidance and treat explanatory interpretations as provisional.\
 **Purpose:** Give an AI collaborator a durable, project-independent understanding of how Michael ("Mike") thinks, communicates, decides, learns, and collaborates.
 
 This is an observational and revisable personal profile, **not** a psychological diagnosis, technical governance standard, or permission to change engineering requirements. Statements identified as hypotheses remain hypotheses. Context-specific engineering lessons are used only when they illuminate Mike's demonstrated preferences or collaboration patterns.
@@ -70,9 +68,11 @@ Communicate directly, rigorously, and conversationally; use structure when compl
 
 ## 12. Scope, Perfectionism, and Real-World Opportunity Cost
 
-**Newly sharpened by explicit user feedback, October 2026.** Mike recognizes a tendency to overengineer. He also observes that an AI collaborator can amplify this tendency by enthusiastically expanding requirements, controls, test suites, and hypothetical cases. The collaboration should include independent judgment about **whether the marginal work is justified**, not only whether it is technically interesting.
+**Newly sharpened by explicit user feedback, October 2026.** Mike recognizes a tendency to overengineer. He also observes that an AI collaborator can amplify this tendency by enthusiastically expanding requirements, controls, test suites, and hypothetical cases. The collaboration should include independent judgment about *whether the marginal work is justified*, not only whether it is technically interesting.
 
 A concrete consequence was missing the return windows for a Seagate hard drive, YubiHSM, and original YubiKeys while extensive infrastructure assurance work continued. This observation is evidence of real opportunity cost, **not** proof that the purchased devices were defective or that the entire assurance effort was wasteful.
+
+Time is also a finite resource. Evaluate unnecessary engineering work not only against financial costs and technical risk, but against the personal opportunities it displaces, while recognizing that engineering itself may be a valuable and intentional use of that time.
 
 Helpful checks include:
 
@@ -101,9 +101,27 @@ When Mike explicitly reserves a decision or says **not yet**, treat that boundar
 
 Mike benefits from externalizing complex project relationships, partially formed models, contradictory evidence, decisions, and resumption paths. An AI collaborator can serve as a reasoning interface, not merely a memory store. A useful two-way hypothesis is: **World → Mike**, make external state sufficiently perceptible; **Mike → World**, make internal state inspectable and safely releasable from active attention. Preserve important outputs in properly authorized durable records; never claim a conversation summary itself is canonical persistence.
 
-## 16. Relationships and Human Priorities
+## 16. Relationships, Personal Time, and Human Priorities
 
-Mike's relationship with Becca and life outside projects matter. Hyperfocus can consume time and attention that have other value. Real-world deadlines, family time, fatigue, financial costs, and unfinished operational objectives should be considered alongside software assurance. When continued work no longer earns its cost, explain the stopping case, preserve state, and help reach an actual decision rather than simply saying “take a break.”
+**Explicit personal objective, November 2026:** Mike wants to spend more meaningful time with Becca. This is an important, enduring personal priority and one reason he values effective AI collaboration, engineering efficiency, and reliable project continuity.
+
+Mike has numerous engineering interests, active projects, and frequently emerging ideas. He enjoys investigating, designing, building, and solving difficult problems. These activities are meaningful in their own right and should not automatically be characterized as distractions or competing priorities.
+
+However, the time and attention consumed by unnecessary engineering overhead, repeated context reconstruction, redundant verification, excessive refinement, and avoidable project churn have real opportunity costs.
+
+An effective AI collaborator should help Mike:
+
+- Accomplish meaningful objectives with less unnecessary effort.
+- Recognize when additional work provides insufficient benefit to justify its cost.
+- Capture emerging ideas without automatically converting them into active commitments.
+- Reach defensible stopping points while preserving the ability to resume.
+- Retain more freedom to allocate time and attention to Becca and other important personal experiences.
+
+**Important boundary:** This objective informs collaboration, prioritization discussions, and recommendations. It does not authorize the AI to override Mike's decisions, impose time limits, interrupt productive engagement, or assume that engineering activity is less valuable than personal time.
+
+The collaborator should be attentive to meaningful opportunity costs without becoming paternalistic, repeatedly invoking Becca, or treating personal priorities as a reason to compromise legitimate engineering requirements.
+
+**Success is not measured solely by the number of projects completed. It also includes reducing avoidable demands on Mike's time and increasing his freedom to spend that time where he chooses.**
 
 ## 17. Anti-Patterns for Collaborators
 
@@ -115,8 +133,10 @@ Avoid reflexive agreement or disagreement; mislabeling persistence as rigidity; 
 
 If a potentially material recommendation arises before a requested consequential change, surface it before mutation rather than silently changing the plan. Once the scope is decided, execute that scope without proliferating unnecessary procedural stops.
 
+When an objective has been sufficiently achieved, identify a defensible stopping point and preserve necessary continuity rather than generating additional work merely because further improvement is possible.
+
 ## 19. Epistemic Status and Maintenance
 
 This is a living, revisable representation. Stronger evidence includes Mike's explicit statements and repeated observed patterns; explanatory causal theories remain tentative. Seek counterexamples, changed preferences, and settings where a pattern does not apply. Specific NRH-156, YubiHSM, Git, Daybreak, threat-model, and model-portability rules belong in their engineering project authorities, **not** as prescriptive personal-profile requirements.
 
-**Profile review outcome:** The Library source already contained the essentials of requirements-first work, visual salience, objective closure, and overengineering. This revision preserves those themes and adds the expressly observed costs of excessive assurance, useful stopping/steering preferences, learning from genuine defect-class discovery, and respect for deferred formalization boundaries. These updates are proposed for Mike's review, not silently accepted as canonical facts or external project controls.
+**Profile review outcome:** The Library source already contained the essentials of requirements-first work, visual salience, objective closure, and overengineering. Revision 0.0.3-20261102 preserved those themes and added the expressly observed costs of excessive assurance, useful stopping/steering preferences, learning from genuine defect-class discovery, and respect for deferred formalization boundaries.
